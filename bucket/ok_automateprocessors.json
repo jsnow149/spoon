@@ -1,16 +1,16 @@
 {
-    "version": "1.01",
+    "version": "1.02",
     "description": "Control the processor power management (min/max throttle) of the active power scheme.",
     "homepage": "https://www.softwareok.com/?seite=Microsoft/Automate.Processors.Energie",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.com/Download/Automate.Processors.Energie_Portable.zip",
-            "hash": "8e6fcd2cf8af545ffcd50f719f46af4b84fac57bf81f1ac4b1cadd8fd42f403b"
+            "hash": "a79e065cee8e026fd7f687d3c4211ee25b581538bf4835a1bda0cb3328a63cba"
         },
         "32bit": {
             "url": "https://www.softwareok.com/Download/Automate.Processors.Energie_Portable.zip",
-            "hash": "8e6fcd2cf8af545ffcd50f719f46af4b84fac57bf81f1ac4b1cadd8fd42f403b"
+            "hash": "a79e065cee8e026fd7f687d3c4211ee25b581538bf4835a1bda0cb3328a63cba"
         }
     },
     "shortcuts": [
@@ -19,9 +19,7 @@
             "softwareOK\\AutomateProcessors"
         ]
     ],
-    "pre_install": [
-        "if (!(Test-Path \"$persist_dir\\Automate.Processors.Energie.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\Automate.Processors.Energie.ini\" -Value $null }"
-    ],
+    "pre_install": "if (!(Test-Path \"$persist_dir\\Automate.Processors.Energie.ini\")) { Set-Content -Encoding ASCII -Path \"$dir\\Automate.Processors.Energie.ini\" -Value $null }",
     "persist": "Automate.Processors.Energie.ini",
     "checkver": {
         "regex": "Automate.Processors.Energie ([\\d.]+)"
