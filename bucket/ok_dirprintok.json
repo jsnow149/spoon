@@ -1,16 +1,16 @@
 {
-    "version": "7.69",
+    "version": "7.71",
     "description": "Print content of a folder.",
     "homepage": "https://softwareok.com/?seite=Microsoft/DirPrintOK",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.com/Download/DirPrintOK_x64.zip",
-            "hash": "10c1a61ee432fbacee9768eb41be00fec06cfb9dcf2db617052b3fdb4f79f1b5"
+            "hash": "520a3a07146f70a914a13fa1e4e5dc9d4ed539faac0820fcc7372cde0f51dc85"
         },
         "32bit": {
             "url": "https://www.softwareok.com/Download/DirPrintOK.zip",
-            "hash": "8bd490d421ed13344c8f55ac9b238b59eff943e2ec56d2e7ca30dbd35128cf0b"
+            "hash": "88c2827c99f8af21c6c0638fcb19d0ffd21805bbc26a539ea5745b31c44cb2d0"
         }
     },
     "shortcuts": [
