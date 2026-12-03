@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0-beta.1",
+    "description": "Customization marketplace for Windows programs.",
+    "homepage": "https://windhawk.net/",
+    "license": {
+        "identifier": "GPL-3.0-or-later",
+        "url": "https://github.com/ramensoftware/windhawk/blob/main/LICENSE"
+    },
+    "url": "https://github.com/ramensoftware/windhawk/releases/download/2.0.0-beta.1/windhawk_setup_offline.exe",
+    "hash": "fd17e069bf60bba069b40b08801f9d1482f3538274d2de5097ee9af73ae03d83",
+    "pre_install": [
+        "if(!(test-path \"$persist_dir\\AppData\\settings.ini\")) {",
+        "    New-Item -ItemType \"Directory\" -Path \"$dir\\AppData\" | Out-Null",
+        "    Set-Content \"$dir\\AppData\\settings.ini\" \"[Settings]`r`nDisableUpdateCheck=1\" -Encoding Unicode",
+        "}"
+    ],
+    "post_install": [
+        "# Windhawk needs to apply permissive access attributes to AppData folder in order to work properly",
+        "Start-Process -FilePath \"$dir\\$fname\" -ArgumentList @('/S', '/portable', \"/D=$dir\") -Wait",
+        "Remove-Item -Path \"$dir\\$fname\" -Force",
+        "startmenu_shortcut \"$dir\\windhawk.exe\" 'Windhawk' $null $null $global",
+        "shim \"$dir\\windhawk.exe\" $global 'windhawk'"
+    ],
+    "persist": "AppData",
+    "post_uninstall": [
+        "# Remove shortcut and shim",
+        "Write-Host \"`nRemoving shortcut $(friendly_path \"$(shortcut_folder $global)\\Windhawk.lnk\")\"",
+        "Remove-Item \"$(shortcut_folder $global)\\Windhawk.lnk\" -Force -ErrorAction Ignore",
+        "rm_shim 'windhawk' \"$(shimdir $global)\""
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/ramensoftware/windhawk/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "(?<tag>v?(?<version>[\\w\\.\\- ]+))"
+    },
+    "autoupdate": {
+        "url": "https://github.com/ramensoftware/windhawk/releases/download/$matchTag/windhawk_setup_offline.exe"
+    }
+}
