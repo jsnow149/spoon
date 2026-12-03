@@ -1,7 +1,8 @@
 {
     "version": "1.0",
     "homepage": "https://www.monitortests.com/forum/Thread-Scaled-Resolution-Editor-SRE",
-    "description": "The only tool you will need to edit icons and cursors.",
+    "description": "Scaled Resolution Editor (SRE) is a tool for editing the list of GPU-scaled resolutions that are automatically added by the graphics driver. For AMD GPUs, it can also add custom VSR resolutions.",
+    "license": "Public Domain",
     "url": "https://www.monitortests.com/download/sre/sre-1.0.zip",
     "hash": "d4653e70c8901b4bcacf9430e6eb69bfcd95b9924e454396991806b1c433877e",
     "shortcuts": [
