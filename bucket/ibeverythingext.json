@@ -1,0 +1,35 @@
+{
+    "version": "0.11.0",
+    "description": "Everything pinyin search and quick selection extension",
+    "homepage": "https://github.com/Chaoses-Ib/IbEverythingExt",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Chaoses-Ib/IbEverythingExt/releases/download/v0.11.0/IbEverythingExt.v0.11.0.zip",
+            "hash": "d1dfffa83f63b7398b03188bb370a323bc19587971bbd9ba5b4fe20afe222546"
+        }
+    },
+    "extract_dir": "IbEverythingExt",
+    "installer": {
+        "script": [
+            "if (installed 'everything' $global) { Copy-Item \"$dir\\bin\\*\" \"$(appdir everything $global)\\current\\\" } else { error 'Please install Everything using Scoop first, then reinstall ibeverythingext.' }",
+            "if ((installed 'everything' $global) -and (Test-Path \"$persist_dir\\config\\IbEverythingExt.yaml\")) { Copy-Item -Force \"$persist_dir\\config\\IbEverythingExt.yaml\" \"$(appdir everything $global)\\current\\\" }"
+        ]
+    },
+    "uninstaller": {
+        "script": "if (installed 'everything' $global) { Remove-Item \"$(appdir everything $global)\\current\\WindowsCodecs.dll\" ; Move-Item -Force \"$(appdir everything $global)\\current\\IbEverythingExt.yaml\" \"$persist_dir\\config\\\" }"
+    },
+    "persist": "config",
+    "suggest": {
+        "everything": "extras/everything"
+    },
+    "notes": "Restart Everything for the changes to take effect. If it crashes, run `scoop uninstall ibeverythingext` to uninstall.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Chaoses-Ib/IbEverythingExt/releases/download/v$version/IbEverythingExt.v$version.zip"
+            }
+        }
+    }
+}
