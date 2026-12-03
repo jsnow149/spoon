@@ -1,0 +1,38 @@
+{
+    "version": "3.3.4",
+    "description": "A custom Discord client offering enhanced performance and Linux support.",
+    "homepage": "https://github.com/Equicord/Equibop",
+    "license": {
+        "identifier": "GPL-3.0-only",
+        "url": "https://github.com/Equicord/Equibop/blob/main/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-win.zip",
+            "hash": "7d4a5e19c62750e02ef71c797197944edb7de5d1ce9c9761f50754eef1e8ac32"
+        },
+        "arm64": {
+            "url": "https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-arm64-win.zip",
+            "hash": "68b403d79f56c5d4b00a163bb5be90aaf7d12d991989edca30159ba0aa2207f2"
+        }
+    },
+    "bin": "equibop.exe",
+    "shortcuts": [
+        [
+            "equibop.exe",
+            "Equibop"
+        ]
+    ],
+    "persist": "Data",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Equicord/Equibop/releases/download/v$version/Equibop-$version-win.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Equicord/Equibop/releases/download/v$version/Equibop-$version-arm64-win.zip"
+            }
+        }
+    }
+}
