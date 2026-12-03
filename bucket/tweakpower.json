@@ -1,7 +1,7 @@
 {
     "version": "2.078",
-    "description": "TweakPower. Optimize Windows made easy",
-    "homepage": "https://kurtzimmermann.com",
+    "description": "Ready for Windows 11 - Optimize Windows made easy",
+    "homepage": "https://kurtzimmermann.com/",
     "license": "freeware",
     "architecture": {
         "64bit": {
@@ -13,16 +13,17 @@
             "hash": "1efeb0e49a1ae617eeb1d2666c5821fe7ff41284db1e31de6e273bef53c0dfa0"
         }
     },
-    "persist": "Settings",
+    "bin": "TweakPower.exe",
     "shortcuts": [
         [
             "TweakPower.exe",
             "TweakPower"
         ]
     ],
+    "persist": "Settings",
     "checkver": {
-        "url": "https://kurtzimmermann.com/downtp_en.html",
-        "regex": "<br>V<strong>ersion ([\\d.]+)"
+        "url": "https://kurtzimmermann.com/index_en.html",
+        "regex": "Download TweakPower ([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
