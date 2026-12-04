@@ -1,16 +1,16 @@
 {
-    "version": "6.1.0.0",
+    "version": "6.8.0.0",
     "description": "Quick CPU. Fine-tune and monitor important CPU and System parameters such as CPU Temperature (Package and Core Temp), CPU Performance, Power, Voltage, Current, Core Parking, Frequency Scaling, System Memory, Turbo Boost, C-States, Speed Shift FIVR Control as well as making other adjustments.",
     "homepage": "https://coderbag.com/product/quickcpu",
     "license": "Public Domain",
     "architecture": {
         "64bit": {
             "url": "https://coderbag.com/assets/downloads/cpm/currentversion/QuickCpuSetup64.zip",
-            "hash": "2f53dbc878a779643502ced814eca3a6945b09932b6a9a7fd2f076845f5af738"
+            "hash": "42e68de9112cdbd8604a933b7e877d9581f73a628c39afee56df7a64c0d2d4ac"
         },
         "32bit": {
             "url": "https://coderbag.com/assets/downloads/cpm/currentversion/QuickCpuSetup32.zip",
-            "hash": "9eb4a41a142a80af4156bc1cb16c82bcb02abf4906db448b7714f8d8b03226fd"
+            "hash": "148d170b7d99327f7b3e8d8a8aefb25f922e2c30e13bd828eee7d5a3c6ac12f3"
         }
     },
     "pre_install": [
