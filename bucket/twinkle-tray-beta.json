@@ -1,0 +1,40 @@
+{
+    "version": "1.18.0-beta2",
+    "description": "Easily manage the brightness of your monitors in Windows from the system tray",
+    "homepage": "https://twinkletray.com/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xanderfrangos/twinkle-tray/releases/download/v1.18.0-beta2/Twinkle.Tray.v1.18.0-beta2.exe#/dl.7z",
+            "hash": "sha256:11fa025a4fab439289bc2ef1e7d38e90f8ae6e5402065eead0200c8fd42528f9",
+            "pre_install": [
+                "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+                "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\Uninstall Twinkle Tray.exe\" -Recurse -Force -ErrorAction SilentlyContinue"
+            ]
+        }
+    },
+    "bin": [
+        [
+            "Twinkle Tray.exe",
+            "twinkle-tray"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Twinkle Tray.exe",
+            "Twinkle Tray"
+        ]
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/xanderfrangos/twinkle-tray/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "^v([\\w.-]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xanderfrangos/twinkle-tray/releases/download/v$version/Twinkle.Tray.v$version.exe#/dl.7z"
+            }
+        }
+    }
+}
