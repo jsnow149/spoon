@@ -1,16 +1,16 @@
 {
-    "version": "1.36",
+    "version": "1.41",
     "description": "Optimize your RAM usage.",
     "homepage": "https://softwareok.com/?seite=Microsoft/RAMagic",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.com/Download/RAMagic.zip",
-            "hash": "f0c6c345aa3fc38e0b9dd6d25750488321a21cf5318db637ba734056261a5d5e"
+            "hash": "874fb337056d99a8eba5c60025b0ef91014a00ff1c720fd70b7f601a40d350cf"
         },
         "32bit": {
             "url": "https://www.softwareok.com/Download/RAMagic.zip",
-            "hash": "f0c6c345aa3fc38e0b9dd6d25750488321a21cf5318db637ba734056261a5d5e"
+            "hash": "874fb337056d99a8eba5c60025b0ef91014a00ff1c720fd70b7f601a40d350cf"
         }
     },
     "shortcuts": [
