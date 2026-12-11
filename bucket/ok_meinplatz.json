@@ -1,16 +1,16 @@
 {
-    "version": "8.78",
+    "version": "8.81",
     "description": "Hard disk scan and folder size tool.",
     "homepage": "https://www.softwareok.com/?seite=Freeware/MeinPlatz",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.com/Download/MeinPlatz_Portable_x64.zip",
-            "hash": "121988c7c7f9ab30a393a2eee5b685b4316d6f353d079c3a0d58af37ecc37609"
+            "hash": "deb01d30cedd1beb6d83b9f98c2abe97cddc7455cbf6a2b2e046bb6d7a132dff"
         },
         "32bit": {
             "url": "https://www.softwareok.com/Download/MeinPlatz_Portable.zip",
-            "hash": "e288c34c510724959a0be4a9fb45b07e139992d6382493da42f18b096b4c7132"
+            "hash": "ea5f83524384d780da2a1383f572d83a7b860ec3f2a0738386d4e507f5df9859"
         }
     },
     "extract_dir": "MeinPlatz",
