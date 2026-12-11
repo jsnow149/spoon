@@ -5,6 +5,7 @@
     "license": "MIT",
     "url": "https://github.com/jarusll/tokri/releases/download/v2026.09.26/Tokri.zip",
     "hash": "93af399276fbb21c3c9fd05146756eb354b8934b2002a1b069aebf229fda2731",
+    "extract_dir": "Tokri",
     "shortcuts": [
         [
             "Tokri.exe",
