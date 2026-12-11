@@ -1,0 +1,39 @@
+{
+    "version": "0.7.2-alpha",
+    "description": "Native drag-and-drop shelf for Window.",
+    "homepage": "https://holdem.iamzub.in/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ipavlin98/traydex/releases/download/v0.7.2-alpha/Traydex-0.7.2-alpha-x64-portable.zip",
+            "hash": "sha256:f9032d224a768ce8142e5df2acefd49d7c3d2bf481bc8b85b8f6178a3da54099"
+        },
+        "32bit": {
+            "url": "https://github.com/ipavlin98/traydex/releases/download/v0.7.2-alpha/Traydex-0.7.2-alpha-x86-portable.zip",
+            "hash": "sha256:76b3f62ddcad9374faeb45e4e87bb27175751af6f04e0d05b10c576d18389417"
+        }
+    },
+    "extract_dir": "Traydex",
+    "shortcuts": [
+        [
+            "Traydex.exe",
+            "Traydex"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://api.github.com/repos/ipavlin98/traydex/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "(?:v|V)?([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ipavlin98/traydex/releases/download/v$version-alpha/Traydex-$version-alpha-x64-portable.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/ipavlin98/traydex/releases/download/v$version-alpha/Traydex-$version-alpha-x86-portable.zip"
+            }
+        }
+    }
+}
