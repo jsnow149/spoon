@@ -1,6 +1,6 @@
 {
     "version": "1.4",
-    "description": "Globally set File Explorer folder views",
+    "description": "A thermal controller for Dell and Alienware systems - open source alternative to AWCC (AWCC)",
     "homepage": "https://github.com/Stevesuk0/Lumine",
     "license": "GNU",
     "url": "https://github.com/Stevesuk0/Lumine/releases/download/v1.4.1/Lumine-v1.4.1-en_US.zip",
