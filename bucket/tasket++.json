@@ -1,0 +1,26 @@
+{
+    "version": "3.2",
+    "description": "Automatically schedule actions you would perform on your PC.",
+    "homepage": "https://apps.microsoft.com/store/detail/XP9CJLHWVXS49P",
+    "license": "GNU",
+    "url": "https://github.com/AmirHammouteneEI/ScheduledPasteAndKeys/releases/download/v3.2-release/Tasket++_v3.2.zip",
+    "hash": "sha256:dca4ace7627ad9874d761f5f1f12b483a8f74e4bb2fe8fd82a7fede835d3ecab",
+    "extract_dir": "Tasket++",
+    "pre_install": [
+        "if (!(Test-Path \"$dir\\programData.ini\")) { New-Item -ItemType File -Path \"$dir\\programData.ini\" | Out-Null }"
+    ],
+    "persist": [
+        "programData.ini",
+        "saved_tasks"
+    ],
+    "shortcuts": [
+        [
+            "Tasket++.exe",
+            "Tasket++"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/AmirHammouteneEI/ScheduledPasteAndKeys/releases/download/v$version-release/Tasket++_v$version.zip"
+    }
+}
