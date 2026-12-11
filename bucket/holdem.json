@@ -1,0 +1,18 @@
+{
+    "version": "3.2.0",
+    "description": "Drag and organize files on your desktop. Dropover alternative.",
+    "homepage": "https://holdem.iamzub.in/",
+    "license": "MIT",
+    "url": "https://github.com/iamzubin/holdem/releases/download/3.2.0/holdem.exe",
+    "hash": "93af399276fbb21c3c9fd05146756eb354b8934b2002a1b069aebf229fda2731",
+    "shortcuts": [
+        [
+            "holdem.exe",
+            "Holdem"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/iamzubin/holdem/releases/download/$version/holdem.exe"
+    }
+}
