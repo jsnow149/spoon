@@ -1,10 +1,10 @@
 {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "description": "Editor for editing Marvel Rivals' StringTable assets.",
     "homepage": "https://github.com/0xSaturno/rivals-st-editor",
     "license": "GNU",
-    "url": "https://github.com/0xSaturno/rivals-st-editor/releases/download/v1.2.0/rivals-st-editor-1.2.0-x86_64-pc-windows-msvc.zip",
-    "hash": "3fb5da6fd608d3c1479df79736cb05a471e12c5ef9d93827c613e604af652ea7",
+    "url": "https://github.com/0xSaturno/rivals-st-editor/releases/download/v1.3.0/rivals-st-editor-1.3.0-x86_64-pc-windows-msvc.zip",
+    "hash": "3089d1021f4e762f468e003fe3d883f41079825b0d9b686889871ac3ed7516c1",
     "shortcuts": [
         [
             "rivals-st-editor.exe",
