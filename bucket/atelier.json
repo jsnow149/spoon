@@ -1,5 +1,5 @@
 {
-    "version": "1.2.26",
+    "version": "1.2.27",
     "homepage": "https://github.com/clownfetus/Atelier",
     "bin": "Atelier.exe",
     "shortcuts": [
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/clownfetus/Atelier/releases/download/v1.2.26/Atelier-Windows-1.2.26.zip",
-            "hash": "29be6236d1e43f67834c40b821f605b1f77461a063b883b0991895df5de0d056"
+            "url": "https://github.com/clownfetus/Atelier/releases/download/v1.2.27/Atelier-Windows-1.2.27.zip",
+            "hash": "8baa4abaa345b517e6270acf0813cc3e4e1c1bbe4032e67ce051e3bc15064648"
         }
     },
     "description": "Supercharged modding interface for Marvel Rivals.",
