@@ -1,16 +1,16 @@
 {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "description": "Native drag-and-drop shelf for Window.",
     "homepage": "https://holdem.iamzub.in/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ipavlin98/traydex/releases/download/v1.2.0-alpha/Traydex-1.2.0-alpha-x64-portable.zip",
-            "hash": "7549a6f3c3a03e89a04d60b8bd591d1044dd256c3015519b55ef6ebce4e4aa22"
+            "url": "https://github.com/ipavlin98/traydex/releases/download/v1.3.0-alpha/Traydex-1.3.0-alpha-x64-portable.zip",
+            "hash": "26ac2424a8b757b3dbf79d23349535d0f88bcb626aea381775c81cf0e13eb84c"
         },
         "32bit": {
-            "url": "https://github.com/ipavlin98/traydex/releases/download/v1.2.0-alpha/Traydex-1.2.0-alpha-x86-portable.zip",
-            "hash": "d1a5d3ccf3b55af987570cca90340335aca8de55cc1477ce17aa313322acfb54"
+            "url": "https://github.com/ipavlin98/traydex/releases/download/v1.3.0-alpha/Traydex-1.3.0-alpha-x86-portable.zip",
+            "hash": "c3f75ce39694176502e0c75b229bdf4690e79b6c203f9e45c07fa8ded96b925f"
         }
     },
     "extract_dir": "Traydex",
