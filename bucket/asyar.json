@@ -1,10 +1,10 @@
 {
-    "version": "0.1.3-4",
+    "version": "0.1.3-5",
     "description": "A fast, native Rust & Tauri launcher.",
     "homepage": "https://asyar.org/",
     "license": "GNU",
-    "url": "https://github.com/Xoshbin/asyar/releases/download/v0.1.3-4/asyar_windows_x64_portable.zip",
-    "hash": "d7c7a2d85222fa8b69e91b74faf0686e55972f11b96663b19bfddc00b440955d",
+    "url": "https://github.com/Xoshbin/asyar/releases/download/v0.1.3-5/asyar_windows_x64_portable.zip",
+    "hash": "47fcd9dc3f17f4c64b98ff81f4e1c8c983bf8b9db0cb1e1d46b10da315c54246",
     "bin": "CompactGUI.exe",
     "shortcuts": [
         [
