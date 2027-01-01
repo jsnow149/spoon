@@ -1,16 +1,16 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "Browse, edit, and investigate the Windows registry in a native app with tabs, familiar Explorer-style navigation, and tools for understanding changes.",
     "homepage": "https://github.com/jiripolasek/RegistryEditor",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jiripolasek/RegistryEditor/releases/download/v0.3.0/Regedit-win-x64.zip",
-            "hash": "d57faca9746153f3dfa445a06181fe2b4f08926467d92578f279d97f23fec337"
+            "url": "https://github.com/jiripolasek/RegistryEditor/releases/download/v0.4.0/Regedit-win-x64.zip",
+            "hash": "049e49f959ad55bfe0fb342352c266d1e2e609ff7c0a73d623d35ed1b5a4ecd6"
         },
         "arm64": {
-            "url": "https://github.com/jiripolasek/RegistryEditor/releases/download/v0.3.0/Regedit-win-arm64.zip",
-            "hash": "6c3707c5e1e2690ecf4c642d818a8cd316d92acd3882bf842c5149300dc6db8d"
+            "url": "https://github.com/jiripolasek/RegistryEditor/releases/download/v0.4.0/Regedit-win-arm64.zip",
+            "hash": "fcfe048df7685aacf14602f97d1bbc60b4ca3c1479dd8133c70e18f300f3ce81"
         }
     },
     "shortcuts": [
